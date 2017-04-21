@@ -56,6 +56,8 @@ Initial sketch:
 
 ### Mongoengine
 
+[Mongoengine vs PyMongo for Django](http://stackoverflow.com/questions/31552914/use-pymongo-in-django-directly) mongoengine wins (ORM implementation)
+
 [Mongoengine Docs](https://django-mongodb-engine.readthedocs.io/en/latest/)  
 [Mongoengine homepage](http://mongoengine.org)
 
