@@ -51,12 +51,14 @@ Initial sketch:
 ### Tutorials
 
 [Django + MongoDB  = Django REST Framework Mongoengine](https://medium.com/@vasjaforutube/django-mongodb-django-rest-framework-mongoengine-ee4eb5857b9a)  
-[Build Your First Python and Django Application](https://scotch.io/tutorials/build-your-first-python-and-django-application)
-[Writing your first Django app](https://docs.djangoproject.com/en/1.11/intro/tutorial01/)
+[Build Your First Python and Django Application](https://scotch.io/tutorials/build-your-first-python-and-django-application)  
+[Writing your first Django app](https://docs.djangoproject.com/en/1.11/intro/tutorial01/)  
+[Using MongoDB as your primary Django databse](https://staltz.com/djangoconfi-mongoengine/#/)  
 
 ### Mongoengine
 
-[Mongoengine vs PyMongo for Django](http://stackoverflow.com/questions/31552914/use-pymongo-in-django-directly) mongoengine wins (ORM implementation)
+[Mongoengine vs PyMongo for Django](http://stackoverflow.com/questions/31552914/use-pymongo-in-django-directly) mongoengine wins (ORM implementation)  
+[Mongoengine Django model integration](http://stackoverflow.com/questions/40602640/managing-databases-in-django-models-sqlite-and-mongoengine)
 
 [Mongoengine Docs](https://django-mongodb-engine.readthedocs.io/en/latest/)  
 [Mongoengine homepage](http://mongoengine.org)
