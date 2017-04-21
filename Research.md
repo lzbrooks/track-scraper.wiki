@@ -4,17 +4,15 @@ Initial sketch:
 
     Table artists
     ----
-    id (primary key)
     name
     description
     homepage
 
     Table albums
     ----
-    id (primary key)
     List(artists)
     name
-    releasedate
+    release_date
     description
     List(genres)
     picture_link
@@ -23,7 +21,6 @@ Initial sketch:
 
     Table tracks
     ----
-    id (primary key)
     name
     List(artists)
     description
@@ -36,13 +33,11 @@ Initial sketch:
 
     Table genres
     ----
-    id (primary key)
     name
     description
 
     Table associations
     ----
-    id (primary key)
     name
     description
 
@@ -57,6 +52,7 @@ Initial sketch:
 
 [Django + MongoDB  = Django REST Framework Mongoengine](https://medium.com/@vasjaforutube/django-mongodb-django-rest-framework-mongoengine-ee4eb5857b9a)  
 [Build Your First Python and Django Application](https://scotch.io/tutorials/build-your-first-python-and-django-application)
+[Writing your first Django app](https://docs.djangoproject.com/en/1.11/intro/tutorial01/)
 
 ### Mongoengine
 
