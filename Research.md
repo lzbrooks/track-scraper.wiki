@@ -46,7 +46,7 @@ Initial sketch:
 [MusicBrainz Database Schema](https://musicbrainz.org/doc/MusicBrainz_Database/Schema)  
 
 
-## MangoDB and Django
+## MongoDB and Django
 
 ### Tutorials
 
