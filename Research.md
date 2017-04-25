@@ -63,6 +63,10 @@ Initial sketch:
 [Mongoengine Docs](https://django-mongodb-engine.readthedocs.io/en/latest/)  
 [Mongoengine homepage](http://mongoengine.org)
 
+### Django
+
+[Django logger code](https://github.com/metakermit/fail-nicely-django)  
+
 ### Deploying to Heroku
 
 #### MongoDB
