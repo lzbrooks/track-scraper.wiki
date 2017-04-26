@@ -76,3 +76,4 @@ Initial sketch:
 #### Django
 [Configuring Django Apps for Heroku](https://devcenter.heroku.com/articles/django-app-configuration#migrating-an-existing-django-project)  
 [Deploying Python and Django Apps on Heroku](https://devcenter.heroku.com/articles/deploying-python)  
+[Heroku Django Starter Template](https://github.com/heroku/heroku-django-template)  
