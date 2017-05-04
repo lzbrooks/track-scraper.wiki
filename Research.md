@@ -67,13 +67,20 @@ Initial sketch:
 
 [Django logger code](https://github.com/metakermit/fail-nicely-django)  
 
-### Deploying to Heroku
+## Deploying to Heroku
 
-#### MongoDB
+### MongoDB
 [Guide for using MongoDB and deploying to Heroku](https://forum.freecodecamp.com/t/guide-for-using-mongodb-and-deploying-to-heroku/19347)  
 [MongoDB Hosting: Database-as-a-Service by mLab](https://mlab.com/)  
 
-#### Django
+### Django
 [Configuring Django Apps for Heroku](https://devcenter.heroku.com/articles/django-app-configuration#migrating-an-existing-django-project)  
 [Deploying Python and Django Apps on Heroku](https://devcenter.heroku.com/articles/deploying-python)  
 [Heroku Django Starter Template](https://github.com/heroku/heroku-django-template)  
+
+### Django Heroku Background Cron Jobs
+[Background Tasks in Python with RQ](https://devcenter.heroku.com/articles/python-rq)  
+[Heroku Scheduler](https://devcenter.heroku.com/articles/scheduler)  
+[Persistent background task Django + Heroku](http://stackoverflow.com/questions/28119232/persistent-background-task-django-heroku)  
+[django-crontab](https://github.com/kraiz/django-crontab)  
+
