@@ -83,4 +83,5 @@ Initial sketch:
 [Heroku Scheduler](https://devcenter.heroku.com/articles/scheduler)  
 [Persistent background task Django + Heroku](http://stackoverflow.com/questions/28119232/persistent-background-task-django-heroku)  
 [django-crontab](https://github.com/kraiz/django-crontab)  
-
+[How can I schedule Django background task in Heroku without using Credit card or without money?](http://stackoverflow.com/questions/41907331/how-can-i-schedule-django-background-task-in-heroku-without-using-credit-card-or)  
+[Django Background Tasks](http://django-background-tasks.readthedocs.io/en/latest/)  
