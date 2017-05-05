@@ -81,7 +81,7 @@ Initial sketch:
 ### Django Heroku Background Cron Jobs
 [Background Tasks in Python with RQ](https://devcenter.heroku.com/articles/python-rq)  
 [Heroku Scheduler](https://devcenter.heroku.com/articles/scheduler)  
-TODO: [set up](http://stackoverflow.com/questions/573618/django-set-up-a-scheduled-job) a [custom base command](https://docs.djangoproject.com/en/1.11/howto/custom-management-commands/) and run it with [Heroku Scheduler](https://devcenter.heroku.com/articles/scheduler) instead of a dedicated worker dyno
+CURRENT SOLUTION: [set up](http://stackoverflow.com/questions/573618/django-set-up-a-scheduled-job) a [custom base command](https://docs.djangoproject.com/en/1.11/howto/custom-management-commands/) and run it with [Heroku Scheduler](https://devcenter.heroku.com/articles/scheduler) instead of a dedicated worker dyno
 
 #### Django Crontab
 ([Commit attempt](https://github.com/lzbrooks/track-scraper/commit/6a560fa4d0099d83304324cebf9169290ba8a114))  
